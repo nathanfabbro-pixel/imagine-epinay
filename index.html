@@ -225,6 +225,19 @@ footer{background:var(--encre);color:rgba(255,255,255,.4);padding:3rem 4rem;}
 @keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
 
 /* BANDEAU PROCHAIN CM */
+.replay{margin-top:68px;background:linear-gradient(135deg,var(--violet) 0%,#3D1E63 100%);color:white;padding:2.5rem;}
+.replay-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:5fr 7fr;gap:2.5rem;align-items:center;}
+.replay-badge{display:inline-block;background:#7FD3A6;color:#1E1236;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.3rem .8rem;border-radius:100px;margin-bottom:1rem;}
+.replay h2{font-family:'Fraunces',serif;font-size:clamp(1.5rem,2.6vw,2.2rem);line-height:1.15;margin-bottom:1rem;color:white;}
+.replay p{font-size:.92rem;line-height:1.6;color:#E6DDF5;margin-bottom:.8rem;}
+.replay-alert{background:rgba(255,255,255,.12);border-radius:10px;padding:.7rem .9rem;color:white!important;}
+.replay-links{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;}
+.replay-btn{display:inline-block;background:white;color:var(--violet);font-weight:700;font-size:.88rem;padding:.7rem 1.2rem;border-radius:100px;text-decoration:none;}
+.replay-btn.ghost{background:transparent;color:white;border:1.5px solid rgba(255,255,255,.6);}
+.replay-video{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);background:#000;}
+.replay-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+.replay + .hero{padding-top:0;}
+@media(max-width:900px){.replay{padding:1.5rem 1.2rem;}.replay-inner{grid-template-columns:1fr;gap:1.5rem;}.replay-video{order:-1;}}
 .cm-banner{margin-top:68px;background:linear-gradient(90deg,var(--violet) 0%,var(--violet-mid) 100%);color:white;padding:.65rem 2.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;position:relative;z-index:190;}
 .cm-banner-left{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;}
 .cm-banner-badge{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);border-radius:100px;padding:.2rem .75rem;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;}
@@ -302,16 +315,24 @@ footer{background:var(--encre);color:rgba(255,255,255,.4);padding:3rem 4rem;}
   <button class="burger" onclick="document.getElementById('consult').scrollIntoView({behavior:'smooth'})">☰</button>
 </nav>
 
-<!-- BANDEAU REUNION PUBLIQUE -->
-<div class="cm-banner" id="cmBanner">
-  <div class="cm-banner-left">
-    <span class="cm-banner-badge">Réunion publique</span>
-    <span class="cm-banner-text"><strong>Lundi 30 novembre à 20h30</strong> — Data center de Ballainvilliers : réunion d'information en visio</span>
+<!-- REPLAY REUNION PUBLIQUE -->
+<section class="replay" id="replay">
+  <div class="replay-inner">
+    <div class="replay-text">
+      <div class="replay-badge">En vidéo · Réunion publique du 30 novembre</div>
+      <h2>Data center de Ballainvilliers&nbsp;: revoir la réunion d'information</h2>
+      <p>Qu'est-ce qu'un data center, que prévoit le projet de Ballainvilliers, quels impacts pour Épinay-sur-Orge et comment donner son avis&nbsp;: la présentation de Laurent Baudon (Association spinolienne pour l'environnement), suivie des questions des habitants.</p>
+      <p class="replay-alert"><strong>Enquête publique prolongée jusqu'au samedi 9 janvier 2027, 12h.</strong> Chacun peut déposer son avis.</p>
+      <div class="replay-links">
+        <a class="replay-btn" href="https://www.registre-numerique.fr/pref91-dataserres-par03-ballainvilliers" target="_blank" rel="noopener">Donner mon avis à l'enquête →</a>
+        <a class="replay-btn ghost" href="https://youtu.be/4ohb-drbXAA" target="_blank" rel="noopener">Voir sur YouTube</a>
+      </div>
+    </div>
+    <div class="replay-video">
+      <iframe src="https://www.youtube-nocookie.com/embed/4ohb-drbXAA" title="Réunion publique sur le data center de Ballainvilliers, 30 novembre 2026" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
   </div>
-  <div class="cm-banner-links">
-    <a href="/reunion-publique">Je m'inscris →</a>
-  </div>
-</div>
+</section>
 
 <!-- HERO -->
 <div class="hero">
@@ -415,17 +436,17 @@ footer{background:var(--encre);color:rgba(255,255,255,.4);padding:3rem 4rem;}
   <h2>Ce que nous <em>faisons</em>,<br>en transparence.</h2>
   <p class="sintro">Comptes-rendus, analyses et prises de position du groupe Imagine Épinay. Retrouvez toutes nos publications sur <a href="https://www.facebook.com/imagine.epinay" target="_blank" rel="noopener" style="color:var(--violet);font-weight:600;">Facebook</a>.</p>
   <div class="actu-grid" style="grid-template-columns:1fr;">
-    <div class="actu-main" onclick="window.location.href='/reunion-publique'">
+    <div class="actu-main" onclick="document.getElementById('replay').scrollIntoView({behavior:'smooth'})">
       <div class="actu-main-img" style="flex-direction:column;gap:.4rem;padding:1.5rem;text-align:center;">
-        <div style="font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7FD3A6;">Réunion publique d'information</div>
-        <div style="font-family:'Fraunces',serif;font-weight:900;font-size:2.2rem;line-height:1.05;color:white;">Lundi 30 novembre · 20h30</div>
-        <div style="font-size:1rem;color:#E6DDF5;">En visio, sur inscription</div>
+        <div style="font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7FD3A6;">▶ Revoir la réunion publique</div>
+        <div style="font-family:'Fraunces',serif;font-weight:900;font-size:2.2rem;line-height:1.05;color:white;">Data center de Ballainvilliers</div>
+        <div style="font-size:1rem;color:#E6DDF5;">Enquête publique jusqu'au 9 janvier 2027, 12h</div>
       </div>
       <div class="actu-main-body">
         <div class="actu-tag">Environnement · Data center</div>
-        <div class="actu-date">15 novembre 2026</div>
-        <h3>Un data center géant à nos portes&nbsp;: informons-nous</h3>
-        <p>À la place des anciens entrepôts des éditions du Seuil, à Ballainvilliers, un data center de 117&nbsp;MW est en projet en limite d'Épinay. Énergie, bruit, santé, chaleur&nbsp;: l'enquête publique est prolongée jusqu'au 9 janvier et aucune réunion publique n'a été proposée aux Spinoliens. Nous en organisons une. <strong style="color:var(--violet);">Je m'inscris →</strong></p>
+        <div class="actu-date">30 novembre 2026</div>
+        <h3>Data center de Ballainvilliers&nbsp;: la réunion publique en vidéo</h3>
+        <p>Plus d'une heure d'informations sur le projet de data center de 117&nbsp;MW prévu en limite d'Épinay&nbsp;: énergie, bruit, groupes électrogènes, PFAS, chaleur, risques sanitaires, et comment contribuer à l'enquête publique, prolongée jusqu'au 9 janvier. <strong style="color:var(--violet);">Regarder la vidéo →</strong></p>
       </div>
     </div>
   </div>
@@ -917,12 +938,6 @@ function showToast(msg){
 }
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ closeModal(); closeArticle(); } });
 
-// Auto-masquage du bandeau après la réunion publique du 30 novembre 2026 à 22h
-(function(){
-  var cmEnd = new Date('2026-11-30T22:00:00');
-  var banner = document.getElementById('cmBanner');
-  if(banner && new Date() > cmEnd){ banner.classList.add('hidden'); }
-})();
 </script>
 </body>
 </html>

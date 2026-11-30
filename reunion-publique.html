@@ -63,9 +63,15 @@ footer a{color:white;}
       <div>20h30</div>
       <div>En visio sur Teams</div>
     </div>
-    <p style="margin-top:1rem;font-size:.95rem;">🔴 La réunion sera enregistrée et restera disponible en ligne dans les semaines à venir.</p>
   </div>
 </section>
+<section style="max-width:900px;margin:2rem auto 0;padding:0 1.2rem;">
+  <p style="background:#E6DDF5;border-radius:12px;padding:1rem 1.2rem;font-size:.95rem;line-height:1.5;"><strong>La réunion a eu lieu le 30 novembre.</strong> Merci aux participants&nbsp;! Retrouvez-la en vidéo ci-dessous. Les inscriptions sont closes.</p>
+  <div style="position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;margin-top:1rem;">
+    <iframe src="https://www.youtube-nocookie.com/embed/4ohb-drbXAA" title="Réunion publique sur le data center de Ballainvilliers, 30 novembre 2026" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+  </div>
+</section>
+
 
 <div class="wrap grid">
   <div class="why">
@@ -81,28 +87,9 @@ footer a{color:white;}
   </div>
 
   <div class="card">
-    <h2>Je m'inscris</h2>
-    <p style="font-size:.92rem;color:var(--gris);margin-bottom:1.2rem;">Le lien de la visio s'affiche dès votre inscription. Nous vous le renverrons aussi par e-mail avant la réunion.</p>
-    <form name="inscription-reunion-30-nov" method="POST" action="/inscription-confirmee" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="subject" value="Nouvelle inscription – réunion publique data center">
-      <p class="hidden"><label>Ne pas remplir&nbsp;: <input name="bot-field"></label></p>
-      <div class="cfg-row">
-        <div class="cfg"><label for="prenom">Prénom *</label><input id="prenom" type="text" name="prenom" autocomplete="given-name" required></div>
-        <div class="cfg"><label for="nom">Nom</label><input id="nom" type="text" name="nom" autocomplete="family-name"></div>
-      </div>
-      <div class="cfg"><label for="email">Adresse e-mail *</label><input id="email" type="email" name="email" autocomplete="email" required></div>
-      <div class="cfg"><label for="commune">Vous habitez à</label>
-        <select id="commune" name="commune">
-          <option value="Épinay-sur-Orge">Épinay-sur-Orge</option>
-          <option value="Ballainvilliers">Ballainvilliers</option>
-          <option value="Autre commune">Autre commune</option>
-        </select>
-      </div>
-      <div class="cfg"><label for="question">Une question à nous poser pour la réunion&nbsp;? (facultatif)</label><textarea id="question" name="question"></textarea></div>
-      <label class="check"><input type="checkbox" name="newsletter" value="oui"><span>J'accepte de recevoir par e-mail les actualités d'Imagine Épinay sur la vie de la commune. Je pourrai me désinscrire à tout moment.</span></label>
-      <button type="submit" class="btn-send">Je m'inscris à la réunion →</button>
-      <p class="rgpd">Vos données sont traitées par le groupe d'élus Imagine Épinay pour organiser cette réunion (envoi du lien et rappel). Elles ne sont transmises à personne d'autre. Sans case cochée ci-dessus, elles sont supprimées au plus tard trois mois après la réunion. Si vous acceptez de recevoir nos actualités, nous les conservons jusqu'à votre désinscription. Vous pouvez accéder à vos données, les rectifier ou les faire supprimer en écrivant à <a href="mailto:imagineepinay@gmail.com">imagineepinay@gmail.com</a>, et saisir la CNIL si besoin <a href="/confidentialite">En savoir plus</a>.</p>
-    </form>
+    <h2 style="font-family:'Fraunces',serif;margin-bottom:.8rem;">Donnez votre avis</h2>
+    <p style="margin-bottom:1rem;">L'enquête publique est prolongée jusqu'au <strong>samedi 9 janvier 2027 à 12h</strong>. Vous pouvez déposer autant de contributions que vous le souhaitez, en ligne ou en mairie de Ballainvilliers lors des permanences du commissaire enquêteur.</p>
+    <a class="btn" href="https://www.registre-numerique.fr/pref91-dataserres-par03-ballainvilliers" target="_blank" rel="noopener" style="display:inline-block;background:var(--violet);color:white;padding:.8rem 1.3rem;border-radius:100px;font-weight:700;text-decoration:none;">Accéder au registre numérique →</a>
   </div>
 </div>
 
